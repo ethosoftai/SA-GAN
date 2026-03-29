@@ -1,8 +1,11 @@
 # SA-GAN for Lunar DEM Reconstruction
 
 This repository contains a Self-Attention Generative Adversarial Network (SA-GAN) designed for 3D Lunar surface reconstruction, transforming 60m/px DEM images into high-resolution 2m/px DEMs. 
+<img width="882" height="483" alt="image" src="https://github.com/user-attachments/assets/4a3b8c38-454f-4398-b495-58f09eeda5d8" />
 
 It has been optimized for high-performance training on multi-GPU nodes (such as A100s) using PyTorch's DistributedDataParallel (DDP), `torch.compile`, and shared-memory datasets.
+<img width="844" height="471" alt="image" src="https://github.com/user-attachments/assets/0d447965-2523-4eb7-bbeb-003f39d465b6" />
+
 
 ## Directory Structure
 
